@@ -1,4 +1,5 @@
 # Claude Code Crash Course
+This is the best project for learning Claude Code.
 
 Learn Claude Code from zero to hero in 2-3 hours. This course takes you from installing the CLI to building automated agent workflows, with short lessons you can read in order.
 
